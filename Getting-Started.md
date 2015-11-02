@@ -1,1 +1,1 @@
-You can get started with lettuce in various ways.
+You can get started with E-MIAGE in various ways.
