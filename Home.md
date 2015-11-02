@@ -1,4 +1,9 @@
+# Bienvenue sur la documentation Wiki E-MIAGE
 
-Le site E-MIAGE est une application web doté d'une interface web de type vitrine et qui a pour objectif de présenté la formation.
+![](http://www.misselis.com/images/accueil-logo_emiage.gif)
 
-De plus, on y retrouve un espace collaboratif de travail qui à pour finalité l'échange de document
+## Le site E-Miage
+### Une interface web de type vitrine correspondant à l'E-Miage de l'université de PARIS-SACLAY
+### Un espace collaboratif de travail
+### ### Aperçu de documents commun
+### ### Référencement de lien 
