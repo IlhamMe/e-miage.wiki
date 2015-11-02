@@ -1,5 +1,5 @@
 **Intro**
-* [[About lettuce]]
+* [[About E-MIAGE]]
 
 **Getting started**
 * [[Getting started]]
