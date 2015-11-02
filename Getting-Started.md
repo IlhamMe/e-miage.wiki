@@ -1,1 +1,1 @@
-Présentation du site E-MIAGE
+You can get started with lettuce in various ways.
