@@ -10,6 +10,7 @@ professionnelles et personnelles ;
 
 # So, why E-Miage?
 Le site web de la E-MIAGE de Paris-Saclay doit permettre de répondre au besoins suivant:
-* Un site dit "vitrine" de la formation MIAGE sur le campus de Paris-Saclay
-* Un espace de travail collaboratif permettant de référencer un certains nombre de documents partager
+* Proposé un site vitrine ouvert au public à des buts de la présentation la formation MIAGE au travers du campus de Paris-Saclay
+* Proposé un espace de travail collaboratif accessible à une population de responsable
+* Proposé un accès sécurisé permettant à des responsable du site d'effectuer les modifications nécéssaire du contenu du site
 
