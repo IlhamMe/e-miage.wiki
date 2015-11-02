@@ -1,1 +1,1 @@
-A propos de l'E-Miage
+Introducing E-MIAGE - why it's built and what it does
