@@ -9,8 +9,6 @@ professionnelles et personnelles ;
 - une spécialisation ou une remise à niveau ponctuelle indépendamment d’un diplôme.
 
 # So, why E-Miage?
-***
-
 Le site web de la E-MIAGE de Paris-Saclay doit permettre de répondre au besoins suivant:
 * Un site dit "vitrine" de la formation MIAGE sur le campus de Paris-Saclay
 * Un espace de travail collaboratif permettant de référencer un certains nombre de documents partager
