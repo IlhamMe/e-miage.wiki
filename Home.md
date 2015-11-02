@@ -1,8 +1,4 @@
-##  Bienvenue sur la documentation Wiki E-MIAGE
-
 ![](http://www.misselis.com/images/accueil-logo_emiage.gif)
-
-
 
 Welcome to the E-MIAGE wiki! You can find topics in the sidebar on the right.
 
