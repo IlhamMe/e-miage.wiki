@@ -1,3 +1,32 @@
+Besoin : 
+Application web e-miage
+Interface web type vitrine
+Présentation de la formation (Publique)
+	Informer
+	Décrire
+Espace collaboratif de travail (Privée, peu d’utilisateur) un ou deux type de utilisateur
+	Echanges de documents
+
+Solutions
+-Réalisation d’une vitrine : Présentation semblable à l’application e-miage de Lyon
+
+-Réalisation d’un espace privée : accessible via un compte utilisateur (login/mdp)
+	référencement de lien vers google docs, dropbox.
+
+-Gestionnaire de contenue/rédaction de la partie vitrine.
+
+->Application web
+
+
+
+Rôles :  
+	Responsable
+	Administratifs
+	Tuteurs enseignants
+
+
+Fonction
+
 se connecter
 
 se déconnecté
