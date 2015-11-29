@@ -31,28 +31,50 @@ On trouvera ci-dessous les différentes fonctionnalité concernant la partie "Ac
 Pour ajouter une référence, il suffit de de renseigner les encarts:
 * `Nom du document`
 * `Lien`
+
 Et appuyer sur le bouton
 * `Ajouter une référence`
 
+***
+
+
 ### Rechercher un document via la barre de recherche
-### Acceder au lien de chaque reference
+
+![](https://github.com/IlhamMe/e-miage/blob/Wiki/PC%20-%20screen/Capture%20d’écran%202015-11-28%20à%2011.58.44.png)
+
+Toutes les références du site sont présentes sur cet page avec à chaque fois les éléments suivants:
+* `Nom du document`: Le nom du document renseigné lors de l'ajout de la référence
+* `Auteur`: L'auteur est la personne qui à ajouter la référence
+* `Lien`: Le lien est celui de l'auteur qui a ajouter la référence
+* `Date`: Il s'agit de la date d'ajout de la référence
+* `Action`: Il s'agit de l'action de suppression qui supprimera définitivement le document de la base
+
+La recherche de documents se fait au travers de la barre de recherche qui filtre de façon instantané les éléments de la liste de référence pour apparaitre comme dans l'exemple ci dessous.
+
+![](https://github.com/IlhamMe/e-miage/blob/Wiki/PC%20-%20screen/Capture%20d’écran%202015-11-28%20à%2011.58.59.png)
+
+***
+
+### Acceder au lien de chaque référence
+
+![](https://github.com/IlhamMe/e-miage/blob/Wiki/PC%20-%20screen/Capture%20d’écran%202015-11-28%20à%2011.58.59.png)
+
+Pour accédé au référence, il suffit de cliqué sur les lien hyper-text présent dans la colonne `Lien` et correspondant au nom du document rechercher.
+
+***
+
 ### Supprimer une reference vers un document de travail
 
+![](https://github.com/IlhamMe/e-miage/blob/Wiki/PC%20-%20screen/Capture%20d’écran%202015-11-28%20à%2011.58.44.png)
 
+Pour supprimer une référence, il suffit de cliquer sur `X` présents dans la colonne 'Action' pour le document que l'utilisateur souhaite supprimé
 
+***
 
+## Gerer les contenus du site
 
+Comme nous l'avons vu précédemment, il est possible d'interagir avec le contenu du site web vitrine E-MIAGE. C'est à partir de l'espace de travail collaboratif que la modifications du site est possible.
 
-Les différentes fonctionnalités de l'application :
-Vitrine(publique) —>Consulter les différentes catégorie
-
-Plateforme Collaborative(protégé par une page de connexion) —> se connecter
-	—> Acceder aux document de travail
-		—>ajouter une reference vers un document de travail
-		—>rechercher un document via la barre de recherche
-		—>acceder au lien de chaque reference
-		—>supprimer une reference vers un document de travail
-	—> Gerer les contenus du site
 		—> ajouter une catégorie
 		—>modifier une categorie (titre et contenu)
 		—>supprimer une catégorie
