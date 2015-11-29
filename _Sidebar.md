@@ -1,8 +1,7 @@
 **Intro**
-* [[About E-MIAGE]]
+* [[A propos de E-MIAGE]]
 
 **Getting started**
 * [[Getting started]]
 * [[Basic usage]]
-
 
