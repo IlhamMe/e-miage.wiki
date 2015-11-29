@@ -10,7 +10,7 @@ Voici un aperçu du site web E-MIAGE. Ce site web est une interface vitrine de l
 
 Cet espace de travail collaboratif doit permettre d'échanger des liens vers des documents des documents partager sur des sites tels que Dropbox, Google Drive...
 
-
+Une pa
 
 
 
