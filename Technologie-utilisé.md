@@ -1,13 +1,14 @@
 **Language**
-* PHP
-* HTML 
-* CSS
-* AJAX 
+> PHP
+> HTML 
+> CSS
+> AJAX 
 
 **Outils de développement**
 
-* WAMP SERVER
-* MySql
+> WAMP SERVER
+> MySql
 
 **Framework**
-Aucun framework n'a utilisé
+
+> Aucun framework n'a utilisé
