@@ -118,6 +118,6 @@ Pour supprimé une catégorie, il suffit de cliquer sur la catégorie à supprim
 Une fois que la catégorie sélectionner apparait, il suffit de supprimé le contenue et de cliqué sur:
 * `Supprimé`
 
-`Attention, une fois que le document supprimé, il n'est plus possible de le récupérer`
+`Attention, une fois que le document supprimé, il n'est plus possible de le récupérer. Ceci dit, l'espace de travail collaboratif ne gère que les liens et les documents directement.`
 
 ***
