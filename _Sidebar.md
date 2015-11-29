@@ -3,7 +3,6 @@
 
 **Getting started**
 * [[Getting started]]
-* [[Migration from 3.x to 4.x]]
 * [[Basic usage]]
 
 
