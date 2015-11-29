@@ -1,19 +1,13 @@
-### Différentes technologie utilisé
-
+**Language**
 * PHP
 * HTML 
 * CSS
 * AJAX 
 
-***
-
-### Différents outils utilisé
+**Outils de développement**
 
 * WAMP SERVER
 * MySql
 
-***
-
-### Framework
-
+**Framework**
 Aucun framework n'a utilisé
