@@ -67,7 +67,9 @@ Pour accédé au référence, il suffit de cliqué sur les lien hyper-text prés
 
 ![](https://github.com/IlhamMe/e-miage/blob/Wiki/PC%20-%20screen/Capture%20d’écran%202015-11-28%20à%2011.58.44.png)
 
-Pour supprimer une référence, il suffit de cliquer sur `X` présents dans la colonne 'Action' pour le document que l'utilisateur souhaite supprimé
+Pour supprimer une référence, il suffit de cliquer sur `X` présents dans la colonne `Action` pour le document que l'utilisateur souhaite supprimé.
+
+`Attention, une fois que le document supprimé, il n'est plus possible de le récupérer`
 
 ***
 
