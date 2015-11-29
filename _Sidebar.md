@@ -7,4 +7,6 @@
 
 **Technical détail**
 *  [[Technologie utilisé]]
+*  [[Version]]
+
 
