@@ -12,7 +12,7 @@ Une fois connecté, l'utilisateur arrive sur cet écran
 ![](https://github.com/IlhamMe/e-miage/blob/Wiki/PC%20-%20screen/Capture%20d’écran%202015-11-28%20à%2011.59.28.png)
 
 Deux grandes partie sont présentes sur cet espace de travail:
-* `[Accéder au document de travail](https://github.com/IlhamMe/e-miage/wiki/Basic-usage#acceder-aux-documents-de-travail)`
+* `Acceder aux documents de travail`
 * `Gérer les contenus du site`
 
 ![](https://github.com/IlhamMe/e-miage/blob/Wiki/PC%20-%20screen/Capture%20d’écran%202015-11-28%20à%2011.57.37.png)
