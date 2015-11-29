@@ -2,17 +2,27 @@
 
 Cet version embarque les éléments suivants:
 
-* Une application web avec une interface type vitrine
-* Plateforme Collaborative(protégé par une page de connexion) 
-Accéder aux document de travail
-ajouter une reference vers un document de travail
-rechercher un document via la barre de recherche
-acceder au lien de chaque reference
-supprimer une reference vers un document de travail
-Gerer les contenus du site**
-ajouter une catégorie
-modifier une categorie (titre et contenu)
-supprimer une catégorie
+**Une application web avec une interface type vitrine**
+
+**Plateforme Collaborative(protégé par une page de connexion)**
+
+* Accéder aux document de travail
+
+> ajouter une reference vers un document de travail
+
+> rechercher un document via la barre de recherche
+
+> acceder au lien de chaque reference
+
+> supprimer une reference vers un document de travail
+
+* Gérer les contenus du site
+
+>  ajouter une catégorie
+
+>  modifier une categorie (titre et contenu)
+
+>  supprimer une catégorie
 
 ***
 
@@ -21,4 +31,3 @@ supprimer une catégorie
 La version 1.1 n'est pas encore disponible et à pour objectif d'embarque une fonctionnalité supplémentaire
 
 * intégration d’un éditeur de texte pour la création du contenu de chaque catégorie
-
