@@ -1,15 +1,11 @@
-You can get started with E-MIAGE in various ways.
+# Le site web E-MIAGE
 
-La partie un peu technique du genre la technologie utilisée et ce qu'il faut pour que le site soit fonctionnelle :
-Utilisation des technologies telles que le PHP, HTML CSS, AJAX
-Utilisation des outils WAMP SERVER, MySql
+![Screenshot de la page d'accueil E-MIAGE](https://github.com/IlhamMe/e-miage/blob/Wiki/Vitrine%20-%20screen/Capture%20d’écran%202015-11-28%20à%2012.02.52.png)
 
-Comment rentrer les premier users et comment les accès se paramètre 
-Il n ya pas de configuration pour les utilisateurs et les accès
-Un seul type d’utilisateur, ils se distinguent par le login, nom et prénom
+Voici un aperçu du site web E-MIAGE. Ce site web est une interface vitrine de la formation MIAGE.
 
-Pour ajouter un utilisateur, il faut les rajouter via la base de données directement (pour l’instant)
+L'accès à ce site est ouvert à tous. 
 
-Les évolutions prévu 
+Pour modifier les éléments du site, il faut se connecté à l'espace de travail collaboratif. Les différentes foncinnalité y seront décrite dans la partie suivante "Basic usage"
 
-—> intégration d’un éditeur de texte pour la création du contenu de chaque catégorie
+***
