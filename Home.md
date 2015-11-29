@@ -5,7 +5,7 @@ Bienvenue dans le wiki de E-MIAGE! Vous pouvez retrouver les différents topics 
 
 ## Navigation rapide
 
-| Overview            | Getting started             | Downloads          | Technical Documentation              |
+| Vue d'enssemble            | Commencer             | Téléchargement          | Documentation technique|
 |---------------------|---------------------------------|--------------------|--------------------------------------|
 | [[a]] | [[b]] | [[c]] | [[d]] |
 | [[About E-MIAGE|About E-MIAGE]] | [[Getting started|Getting-Started]]     | [[Download|Download]] | [[Technical Documentation|Technical Documentation]]|
