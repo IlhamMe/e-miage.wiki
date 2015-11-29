@@ -6,7 +6,7 @@ Cet version embarque les éléments suivants:
 
 **Plateforme Collaborative(protégé par une page de connexion)**
 
-* Accéder aux document de travail
+* Accéder aux documents de travail
 
 > ajouter une reference vers un document de travail
 
