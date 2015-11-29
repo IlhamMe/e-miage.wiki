@@ -1,4 +1,5 @@
 **Intro**
+* [[Home]]
 * [[About E-MIAGE]]
 
 **Getting started**
@@ -8,5 +9,4 @@
 **Technical détail**
 *  [[Technologie utilisé]]
 *  [[Version]]
-*  [[Download]]
-
+*  [[Downloads]]
