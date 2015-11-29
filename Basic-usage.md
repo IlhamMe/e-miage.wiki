@@ -1,3 +1,5 @@
+![](https://github.com/IlhamMe/e-miage/blob/Wiki/PC%20-%20screen/Capture%20d’écran%202015-11-28%20à%2011.57.27.png)
+
 Les différentes fonctionnalités de l'application :
 Vitrine(publique) —>Consulter les différentes catégorie
 
