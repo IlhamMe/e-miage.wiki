@@ -1,6 +1,6 @@
 A step-by-step guide to use E-MIAGE
 
-Pour pouvoir utilisé l'application, étant donné que celle-ci est en phase de test et n'est pas encore héberger, il faut prévoir les éléments suivants:
+Pour pouvoir utiliser l'application, étant donné que celle-ci est en phase de test et n'est pas encore héberger, il faut prévoir les éléments suivants:
 
 | WINDOWS                                  | OS             |
 |------------------------------------------|------------------------|
