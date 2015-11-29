@@ -9,4 +9,4 @@ Bienvenue dans le wiki de E-MIAGE! Vous pouvez retrouver les différents topics 
 |---------------------|---------------------------------|--------------------|--------------------------------------|
 | [[a]] | [[b]] | [[c]] | [[d]] |
 | [[About E-MIAGE|About E-MIAGE]] | [[Getting started|Getting-Started]]     | [[Basic usage|Basic usage]] | [[Downloads|Downloads]]|
-| Introducing E-MIAGE - why it's built and what it does | Aperçu de la vitrine E-Miage | Aperçu des différentes fonctionalité  | Quelque informations technique pour le lancement de l'application |
+| Introducing E-MIAGE - why it's built and what it does | Aperçu de la vitrine E-Miage | Aperçu des différentes fonctionalité  | Quelques informations technique pour le lancement de l'application |
