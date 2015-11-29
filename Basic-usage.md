@@ -73,8 +73,49 @@ Pour supprimer une référence, il suffit de cliquer sur `X` présents dans la c
 
 ## Gerer les contenus du site
 
-Comme nous l'avons vu précédemment, il est possible d'interagir avec le contenu du site web vitrine E-MIAGE. C'est à partir de l'espace de travail collaboratif que la modifications du site est possible.
+Comme nous l'avons vu précédemment, il est possible d'interagir avec le contenu du site web vitrine E-MIAGE. C'est à partir de l'espace de travail collaboratif que la modifications du site est possible et les différentes fonctionnalité sont décrite ci-dessous.
 
-		—> ajouter une catégorie
-		—>modifier une categorie (titre et contenu)
-		—>supprimer une catégorie
+Pour y accéder, il faut cliquer tout abord sur `Gérer les contenu du site`
+
+***
+
+
+### Ajouter une catégorie
+
+![](https://github.com/IlhamMe/e-miage/blob/Wiki/PC%20-%20screen/Capture%20d’écran%202015-11-28%20à%2012.00.44.png)
+
+Pour ajouter une nouvelle catégorie, il suffit de renseigner:
+* `Titre`: Pour renseigner le nom de la catégorie
+
+Et sauvegarder en cliquant sur
+* `Ajouter une catégorie`
+
+La catégorie appairaitra dans l'ordre d'ajout comme ci-dessous
+![](https://github.com/IlhamMe/e-miage/blob/Wiki/PC%20-%20screen/Capture%20d’écran%202015-11-28%20à%2012.00.54.png)
+
+***
+
+### Modifier une categorie
+Pour modifié une catégorie, il suffit de cliquer sur la catégorie à modifier comme dans l'exemple ci-dessous `Catégorie N`
+
+![](https://github.com/IlhamMe/e-miage/blob/Wiki/PC%20-%20screen/Capture%20d’écran%202015-11-28%20à%2012.01.20.png)
+
+Une fois que la catégorie sélectionner apparait, il suffit de modifier le contenue:
+* `je met à jour le contenu` 
+et de cliqué sur:
+* `Mettre à jour`
+
+***
+
+### Supprimer une catégorie
+
+Pour supprimé une catégorie, il suffit de cliquer sur la catégorie à supprimé comme dans l'exemple ci-dessous `Catégorie N`
+
+![](https://github.com/IlhamMe/e-miage/blob/Wiki/PC%20-%20screen/Capture%20d’écran%202015-11-28%20à%2012.01.20.png)
+
+Une fois que la catégorie sélectionner apparait, il suffit de supprimé le contenue et de cliqué sur:
+* `Supprimé`
+
+`Attention, une fois que le document supprimé, il n'est plus possible de le récupérer`
+
+***
