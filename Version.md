@@ -1,4 +1,4 @@
-### **V1.0 (Version actuelle)**
+### **V1.0 (version actuelle)**
 
 Cet version embarque les éléments suivants:
 
