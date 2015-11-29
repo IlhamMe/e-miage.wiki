@@ -5,3 +5,6 @@
 * [[Getting started]]
 * [[Basic usage]]
 
+**Technical détail**
+*  [[Technologie utilisé]]
+
