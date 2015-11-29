@@ -5,10 +5,14 @@
 * CSS
 * AJAX 
 
+***
+
 ### Différents outils utilisé
 
 * WAMP SERVER
 * MySql
+
+***
 
 ### Framework
 
