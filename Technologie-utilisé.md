@@ -1,8 +1,14 @@
 **Language**
 
-Différents langages on été utilisé et chacun d'eux a des fin différents
+Différents langages on été utilisés et chacun d'eux à des fins différents
 
-``PHP``
+|``PHP``|   aaaa  |
+|--------|--------|
+------|-----|
+|--------|--------|
+------|-----|
+|--------|--------|
+------|-----|
 
 ``HTML``
 
