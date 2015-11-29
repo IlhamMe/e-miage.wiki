@@ -1,4 +1,4 @@
-                      ![](http://www.misselis.com/images/accueil-logo_emiage.gif)
+![](http://www.misselis.com/images/accueil-logo_emiage.gif)
 
 Le master MIAGE (Méthodes Informatiques Appliquées à la Gestion de l’Entreprise) est un diplôme national habilité à l’Université d’Evry-Val-d’Essonne depuis 1991. A compter de septembre 2015, il est possible de suivre la première année du master à distance1 dans le cadre de la formation continue, selon un dispositif national « E-miage ». Ce dispositif s’appuie sur un consortium international E-MIAGE constitué en 2015 de 9 universités françaises et d’un certain nombre d’établissements étrangers (source http://www.e-miage.fr/). Les modules constitutifs de chaque Unité d’Enseignement (UE) du master MIAGE sont proposés sous la forme d’activités pédagogiques accessibles à distance. Les apprenants bénéficient d’un tuteur et de l’appui de l’université d’inscription notamment lors des regroupements présentiels.
 
