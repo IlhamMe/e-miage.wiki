@@ -6,6 +6,6 @@ Voici un aperçu du site web E-MIAGE. Ce site web est une interface vitrine de l
 
 L'accès à ce site est ouvert à tous. 
 
-Pour modifier les éléments du site, il faut se connecté à l'espace de travail collaboratif. Les différentes foncinnalité y seront décrite dans la partie suivante "Basic usage"
+Pour modifier les éléments du site, il faut se connecter à l'espace de travail collaboratif. Les différentes fonctionnalités y seront décrites dans la partie suivante "Basic usage"
 
 ***
