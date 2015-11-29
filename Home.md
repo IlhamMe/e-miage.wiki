@@ -1,9 +1,9 @@
 ![](http://www.misselis.com/images/accueil-logo_emiage.gif)
 
-Welcome to the E-MIAGE wiki! You can find topics in the sidebar on the right.
+Bienvenue dans le wiki de E-MIAGE! Vous pouvez retrouver les différents topics dans la bar latéral situé à droite.
 
 
-## Quick navigation
+## Navigation rapide
 
 | Overview            | Getting started             | Downloads          | Technical Documentation              |
 |---------------------|---------------------------------|--------------------|--------------------------------------|
