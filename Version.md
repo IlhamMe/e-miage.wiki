@@ -26,7 +26,7 @@ Cette version embarque les éléments suivants:
 
 ***
 
-### **V1.1 (version futur)**
+### **V1.5 (version futur)**
 
 La version 1.1 n'est pas encore disponible et a pour objectif d'embarquer une fonctionnalité supplémentaire
 
