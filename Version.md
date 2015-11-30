@@ -31,3 +31,5 @@ Cette version embarque les éléments suivants:
 La version 1.1 n'est pas encore disponible et a pour objectif d'embarquer une fonctionnalité supplémentaire
 
 * intégration d’un éditeur de texte pour la création du contenu de chaque catégorie
+
+* ajout du bouton notification
