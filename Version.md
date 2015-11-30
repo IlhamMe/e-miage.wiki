@@ -33,3 +33,11 @@ La version 1.1 n'est pas encore disponible et a pour objectif d'embarquer une fo
 * intégration d’un éditeur de texte pour la création du contenu de chaque catégorie
 
 * ajout du bouton notification
+
+* définition de rôles utilisateur dans la partie privé
+
+* permettre de télécharger un document via le lien de l'application
+
+* intégré la partie privé de l'application à la partie public
+
+* ajout d'un gestionnaire utilisateur
